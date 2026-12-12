@@ -1,6 +1,16 @@
 {
   "owner": "helmfile",
   "repo": "helmfile-action",
-  "version": "",
-  "url": "https://github.com/helmfile/helmfile-action"
+  "version": "v2.5.0",
+  "commit_sha": "1738e2ee9e68b757f56ad691567927c3ad61bb7f",
+  "url": "https://github.com/helmfile/helmfile-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/helmfile/helmfile-action/v2.5.0/sha256-77fd72c20b7f373d4d4ee6aaf3eb94cc97fb2cf9a08b5f40cae4e34854c2a95f.tar.gz",
+    "sha256": "77fd72c20b7f373d4d4ee6aaf3eb94cc97fb2cf9a08b5f40cae4e34854c2a95f",
+    "size_bytes": 623713
+  }
 }
